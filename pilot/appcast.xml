@@ -4,6 +4,17 @@
         <title>Jenaplan-Kompetenzmanager</title>
         <item>
             <title>0.6.2</title>
+            <pubDate>Sun, 20 Dec 2026 09:41:41 +0100</pubDate>
+            <sparkle:minimumUpdateVersion>412</sparkle:minimumUpdateVersion>
+            <sparkle:version>437</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="/dPZy9lcoKqXd2XRgXsCD5Xtcyrs49eoo5ffaqB02cvNKxz1cJPf2gpfzlX/xvlczcxvxZk8Xz8oP5MJATd5Bw==" sparkle:length="5907">https://joergg87.github.io/Jenaplan-Kompetenzmanager-Update/pilot/Jenaplan-Kompetenzmanager-0.6.2-build437-macOS-arm64.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/JoergG87/Jenaplan-Kompetenzmanager-Update/releases/download/v0.6.2-build437/Jenaplan-Kompetenzmanager-0.6.2-macOS-arm64.dmg" length="63989254" type="application/octet-stream" sparkle:edSignature="4PP5LUUL6JdOR8dSTWYzKhOZzXKhrs5k0+OCin0hAH7A7GUrCeGpEqUfp3yB73MOd5H/nNYnVpYmwO/c/ZHICg==" />
+        </item>
+        <item>
+            <title>0.6.2</title>
             <pubDate>Sat, 19 Dec 2026 23:39:49 +0100</pubDate>
             <sparkle:minimumUpdateVersion>412</sparkle:minimumUpdateVersion>
             <sparkle:version>432</sparkle:version>
@@ -137,6 +148,6 @@
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: edK8lLhEGSRxKKtT21DGphA6+vxxDqDL982+JGwq3mR0BZFaaA3qQeWrpMqT1UVUfo1/7NAFY4D7GkSFxc7bCg==
-length: 13875
+edSignature: ObuGroZqrzQ+XExRUh8R08S/Hf5ySsM40e/5mcSpZ0edx9GVyNxU35WM+tt1OPMC1n4Wfsy1kalnTtuEcarKAQ==
+length: 15020
 -->
